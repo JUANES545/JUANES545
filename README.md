@@ -1,52 +1,44 @@
-### Hello there 😸 my name is Juan Mejía.
-<p>
-   <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0" target="_blank"><img src="https://img.shields.io/badge/Juan_Mejía-0A66C2?style=flat-square&logo=Linkedin&logoColor=white"/></a>
-  <a href="mailto:juanes.reich@gmail.com" target="_blank"><img src="https://img.shields.io/badge/juanes.reich@gmail.com-EA4335?style=flat-square&logo=Gmail&logoColor=white"/></a>
-</p>
-I'm a mechatronic engineer with experience in the development of robots to operate in different areas, such as: physiotherapy, entertainment, competencies and learning.
+# Juan Mejía
 
-Enthusiastic programmer of applications for Android, pc and mobile devices games. 🚀
+Software Engineer based in Bogotá, Colombia, with 6 years of experience building Android applications, backend integrations, and production-facing developer platforms, including nearly 5 years at Mercado Libre. I focus on Kotlin, Java, Python, TypeScript, Node.js, and technically grounded product delivery across engineering and cross-functional teams. [LinkedIn](https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0)
 
-### You can see some of my projects here: 🎨
-<p>
-  <a href="https://juanes545.github.io/WebJuan/" target="_blank"><img src="https://img.shields.io/badge/Personal_web_page-0A66C2?style=flat-square&logo=Unity&logoColor=black"/></a>
-   <a href="https://www.youtube.com/channel/UCfSzXq6YzepY6ZhUQ2a44pw" target="_blank"><img src="https://img.shields.io/badge/YouTube_Juan_Esteban_Mejía-EA4335?style=flat-square&logo=YouTube&logoColor=white"/></a>
-</p>
+## What I Work On
 
-## Skills
-#### 💪 Platforms & Languages:
+- Platform and backend integration work with Kotlin, Java, Python, TypeScript, Node.js, and REST APIs.
+- Android and mobile engineering with a strong focus on Kotlin, Jetpack Compose, product quality, and debugging.
+- AI-assisted engineering workflows using Claude, Codex, reusable skills, and MCP integrations for troubleshooting, documentation, and code review.
 
-[![Android_Studio](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white&labelColor=red)]()
-[![Kotlin](https://img.shields.io/badge/Kotlin-FFCA28?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=red)]()
-</br>
-[![JavaScript](https://img.shields.io/badge/JavaScript-007396?style=for-the-badge&logo=javaScript&logoColor=white&labelColor=yellow)]()
-[![PHP](https://img.shields.io/badge/php-434141?style=for-the-badge&logo=php&logoColor=white&labelColor=purple)]()
-</br>
-[![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white&labelColor=red)]()
-[![Unity](https://img.shields.io/badge/Unity-434141?style=for-the-badge&logo=unity&logoColor=white&labelColor=black)]()
-</br>
-[![Python](https://img.shields.io/badge/Python-0AC1C1?style=for-the-badge&logo=python&logoColor=yellow&labelColor=red)]()
-[![HTML](https://img.shields.io/badge/Html-orange?style=for-the-badge&logo=html&logoColor=white&labelColor=red)]()
+## Selected Work
 
-#### 🛠  Tools:
-<p>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=Firebase&logoColor=black"/>
-   <img src="https://img.shields.io/badge/Composer-blue?style=flat-square&logo=Composer&logoColor=black"/>
-  </br>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Github-FFFFFF?style=flat-square&logo=Github&logoColor=black"/>
-</p>
-<!--
-**JUANES545/JUANES545** is a ✨ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### [DeckBridge](https://github.com/JUANES545/DeckBridge)
+Android macro deck app built with Kotlin and Jetpack Compose that connects to host agents over LAN through discovery, HTTP, and QR pairing, with release builds published for distribution.
 
-Here are some ideas to get you started:
+**Tech:** Kotlin, Jetpack Compose, Android, LAN discovery, HTTP, QR pairing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [DeckBridgeAgent](https://github.com/JUANES545/DeckBridgeAgent)
+Cross-platform Python host agent for macOS and Windows that receives actions from the Android app, exposes an HTTP API, manages pairing, supports desktop automation, and includes tests plus GitHub workflow configuration.
+
+**Tech:** Python, HTTP API, desktop automation, macOS, Windows, tests, GitHub Actions
+
+## Technical Focus
+
+**Languages**  
+Kotlin, Java, Python, TypeScript, Node.js
+
+**Backend & Integrations**  
+REST API integrations, service debugging, API design support, cross-system integration work
+
+**Production Engineering**  
+Observability, Datadog dashboards and metrics, debugging, code review, technical design, mentoring, cross-functional collaboration
+
+**AI-Assisted Development**  
+Claude, Codex, reusable skills, MCP integrations, AI-supported troubleshooting, documentation, and review workflows
+
+## Experience Snapshot
+
+### Mercado Libre
+Nearly 5 years contributing to Mercado Libre, including work on Meli Store, an internal platform used by thousands of developers. Contributions included improving a shared Kotlin and Swift library and reducing load time by 20%, participating in technical design and architecture decisions, and building Datadog dashboards and metrics to support product visibility and operational debugging.
+
+## Contact
+
+Connect on [LinkedIn](https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0).
