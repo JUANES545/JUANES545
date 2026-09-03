@@ -5,6 +5,7 @@
 ### Software Engineer · Bogotá, Colombia
 
 <p>
+  <a href="https://juanes545.github.io/studio/"><img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=flat-square&logo=github&logoColor=white" alt="Juan's project portfolio" /></a>
   <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:juanes.reich@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Juan" /></a>
 </p>
@@ -76,6 +77,6 @@ I enjoy the engineering loop around the implementation too: observability, root-
 
 <div align="center">
 
-<sub>Say hello on <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0">LinkedIn</a> or <a href="mailto:juanes.reich@gmail.com">email</a>.</sub>
+<sub>Explore my <a href="https://juanes545.github.io/studio/">project portfolio</a>, say hello on <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0">LinkedIn</a>, or <a href="mailto:juanes.reich@gmail.com">email</a>.</sub>
 
 </div>
