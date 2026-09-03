@@ -1,44 +1,81 @@
+<div align="center">
+
 # Juan Mejía
 
-Software Engineer based in Bogotá, Colombia, with 6 years of experience building Android applications, backend integrations, and production-facing developer platforms, including nearly 5 years at Mercado Libre. I focus on Kotlin, Java, Python, TypeScript, Node.js, and technically grounded product delivery across engineering and cross-functional teams. [LinkedIn](https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0)
+### Software Engineer · Bogotá, Colombia
 
-## What I Work On
+<p>
+  <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:juanes.reich@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Juan" /></a>
+</p>
 
-- Platform and backend integration work with Kotlin, Java, Python, TypeScript, Node.js, and REST APIs.
-- Android and mobile engineering with a strong focus on Kotlin, Jetpack Compose, product quality, and debugging.
-- AI-assisted engineering workflows using Claude, Codex, reusable skills, and MCP integrations for troubleshooting, documentation, and code review.
+</div>
 
-## Selected Work
+```text
+> Building the plumbing that lets products talk to each other.
+> Then making the experience feel obvious.
+```
 
-### [DeckBridge](https://github.com/JUANES545/DeckBridge)
-Android macro deck app built with Kotlin and Jetpack Compose that connects to host agents over LAN through discovery, HTTP, and QR pairing, with release builds published for distribution.
+For 6 years, I have built Android experiences, platform capabilities, and the integrations behind them. Nearly 5 of those years have been at Mercado Libre, working on production systems where thoughtful design, careful debugging, and collaboration matter as much as the code.
 
-**Tech:** Kotlin, Jetpack Compose, Android, LAN discovery, HTTP, QR pairing
+## The Workbench
 
-### [DeckBridgeAgent](https://github.com/JUANES545/DeckBridgeAgent)
-Cross-platform Python host agent for macOS and Windows that receives actions from the Android app, exposes an HTTP API, manages pairing, supports desktop automation, and includes tests plus GitHub workflow configuration.
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" height="52" alt="Kotlin" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="52" alt="Java" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="52" alt="Python" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="52" alt="TypeScript" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="52" alt="Node.js" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" height="52" alt="Android" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="52" alt="Git" />
+</p>
 
-**Tech:** Python, HTTP API, desktop automation, macOS, Windows, tests, GitHub Actions
+<div align="center">
+  <sub>Kotlin · Java · Python · TypeScript · Node.js · Android · Git</sub>
+</div>
 
-## Technical Focus
+## What I Like Building
 
-**Languages**  
-Kotlin, Java, Python, TypeScript, Node.js
+| | |
+| :-- | :-- |
+| **Platform & integrations** | APIs, shared libraries, and the unglamorous-but-essential work that makes teams move faster. |
+| **Android & mobile** | Native experiences with Kotlin and Jetpack Compose, from interaction details to the systems they connect to. |
+| **AI-assisted engineering** | Practical workflows with Claude, Codex, reusable skills, and MCP integrations for investigation, documentation, and code review. |
 
-**Backend & Integrations**  
-REST API integrations, service debugging, API design support, cross-system integration work
+## Featured Builds
 
-**Production Engineering**  
-Observability, Datadog dashboards and metrics, debugging, code review, technical design, mentoring, cross-functional collaboration
+### [DeckBridge](https://github.com/JUANES545/DeckBridge) · a pocket-sized control deck
 
-**AI-Assisted Development**  
-Claude, Codex, reusable skills, MCP integrations, AI-supported troubleshooting, documentation, and review workflows
+An Android macro deck built with Kotlin and Jetpack Compose. It finds host agents on the local network, pairs through QR codes, and sends controls over HTTP. Release builds make it easy to put a physical-feeling control surface in your pocket.
 
-## Experience Snapshot
+`Kotlin` · `Jetpack Compose` · `Android` · `LAN discovery` · `HTTP` · `QR pairing`
 
-### Mercado Libre
-Nearly 5 years contributing to Mercado Libre, including work on Meli Store, an internal platform used by thousands of developers. Contributions included improving a shared Kotlin and Swift library and reducing load time by 20%, participating in technical design and architecture decisions, and building Datadog dashboards and metrics to support product visibility and operational debugging.
+### [DeckBridgeAgent](https://github.com/JUANES545/DeckBridgeAgent) · the desktop half
 
-## Contact
+A cross-platform Python agent for macOS and Windows. It receives actions from DeckBridge, provides an HTTP API and pairing flow, and turns those actions into desktop automation. The project includes tests and GitHub workflow configuration.
 
-Connect on [LinkedIn](https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0).
+`Python` · `HTTP API` · `Desktop automation` · `macOS` · `Windows` · `GitHub Actions`
+
+## Built In Production
+
+### Mercado Libre · nearly 5 years
+
+Worked on **Meli Store**, an internal platform used by thousands of developers. I helped improve a shared Kotlin and Swift library, reducing load time by **20%**, contributed to technical design and architecture decisions, and built Datadog dashboards and metrics for product visibility and debugging.
+
+I enjoy the engineering loop around the implementation too: observability, root-cause analysis, code reviews, mentoring, and working with the people who turn a technical decision into a useful product.
+
+## Signals I Care About
+
+`clear interfaces` · `useful metrics` · `good debugging stories` · `code that teammates can extend` · `small details that make a product click`
+
+<div align="center">
+
+<sub>Say hello on <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0">LinkedIn</a> or <a href="mailto:juanes.reich@gmail.com">email</a>.</sub>
+
+</div>
