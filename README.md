@@ -43,19 +43,21 @@ Run those shortcuts on Windows or macOS over your local network.
 
 ## Inside my toolbox
 
-**Backend** <img width="192" align="middle" src="https://skillicons.dev/icons?i=go,java,spring,py,flask,nodejs&amp;theme=dark" alt="Go, Java, Spring Boot, Python, Flask and Node.js">
+**Backend** <img width="192" align="middle" src="https://skillicons.dev/icons?i=go,java,spring,py,flask,nodejs&amp;theme=dark" alt="Go, Java, Spring Boot, Python, Flask and Node.js"> <img width="28" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/openapi/openapi-original.svg" alt="OpenAPI">
 
 **Web** <img width="126" align="middle" src="https://skillicons.dev/icons?i=js,ts,react,angular&amp;theme=dark" alt="JavaScript, TypeScript, React and Angular">
 
 **Mobile** <img width="126" align="middle" src="https://skillicons.dev/icons?i=kotlin,androidstudio,react,swift&amp;theme=dark" alt="Kotlin, Android Studio, React Native and Swift">
 
-**Desktop** <img width="61" align="middle" src="https://skillicons.dev/icons?i=rust,cs&amp;theme=dark" alt="Rust and C#">
+**Desktop** <img width="61" align="middle" src="https://skillicons.dev/icons?i=rust,cs&amp;theme=dark" alt="Rust and C#"> <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/dotnet/ACD8DE"><img width="28" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt=".NET"></picture> <img width="28" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/windows11/windows11-original.svg" alt="Windows">
 
 **AI & automation** <img width="28" align="middle" src="https://cdn.simpleicons.org/ollama/111827/FFFFFF" alt="Ollama"> <img width="28" align="middle" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/qwen-color.svg" alt="Qwen"> <img width="28" align="middle" src="https://cdn.simpleicons.org/modelcontextprotocol/111827/FFFFFF" alt="Model Context Protocol (MCP)"> <img width="28" align="middle" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/comfyui-color.svg" alt="ComfyUI"> <img width="93" align="middle" src="https://skillicons.dev/icons?i=py,powershell,bash&amp;theme=dark" alt="Python, PowerShell and Bash">
 
 **Cloud & DevOps** <img width="192" align="middle" src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,githubactions&amp;theme=dark" alt="AWS, Docker, Kubernetes, Terraform, Jenkins and GitHub Actions">
 
-**Data** <img width="61" align="middle" src="https://skillicons.dev/icons?i=postgres,redis&amp;theme=dark" alt="PostgreSQL and Redis">
+**Data** <img width="61" align="middle" src="https://skillicons.dev/icons?i=postgres,redis&amp;theme=dark" alt="PostgreSQL and Redis"> <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/sqlalchemy/ACD8DE"><img width="28" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy"></picture>
+
+**Testing** <img width="28" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg" alt="pytest"> <img width="28" align="middle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/k6/k6-original.svg" alt="k6">
 
 ## What the snake ate
 
