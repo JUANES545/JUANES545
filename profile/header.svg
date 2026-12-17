@@ -45,6 +45,9 @@
       <stop offset="1" stop-color="#23a7b6"/>
     </linearGradient>
     <path id="crest" pathLength="1000" d="M-60 172 C65 36 114 145 241 175 S500 235 656 156 S802 81 914 170"/>
+    <clipPath id="above-water">
+      <path class="near" d="M-60 172 C65 36 114 145 241 175 S500 235 656 156 S802 81 914 170 V0 H-60Z"/>
+    </clipPath>
     <g id="mesh" fill="none" stroke="url(#foam)">
       <use xlink:href="#crest"/>
       <path d="M-60 175 C68 51 113 141 241 177 S500 230 656 162 S804 82 914 174"/>
@@ -60,18 +63,9 @@
       <use xlink:href="#crest" stroke-width="7" opacity=".35"/>
       <use xlink:href="#crest" stroke-width="3.5"/>
     </g>
-  </defs>
-  <rect width="854" height="240" fill="url(#linear)"/>
-  <g aria-hidden="true">
-    <g class="far">
-      <g transform="translate(854 14) scale(-1 1)" opacity=".42">
-        <use xlink:href="#mesh"/>
-        <use xlink:href="#mesh" y="36" opacity=".6"/>
-      </g>
-    </g>
-    <g transform="translate(373 96) scale(2.7)" shape-rendering="crispEdges">
+    <g id="pup" transform="translate(373 96) scale(2.7)" shape-rendering="crispEdges">
       <!-- Long ears and a white ruff behind the muzzle. -->
-      <path fill="#fffaf0" d="M11 13h16v1h4v2h3v2h2v3h1v4h1v7h-1v2h-2v2h-4v2h-3v2H3v-2H2v-7h1v-5h1v-4h1v-3h1v-2h2v-2h3z"/>
+      <path fill="#fffaf0" d="M11 13h16v1h4v2h3v2h2v3h1v4h1v7h-1v2h-2v2h-4v2h-3v8H3v-8H2v-7h1v-5h1v-4h1v-3h1v-2h2v-2h3z"/>
       <path fill="#d8c8b8" d="M11 16H9v2H7v4H6v5H5v4H4v7h3v-2h2v-6h1v4h2v-8h-1v-6h1v-4zM28 15h2v2h3v2h2v4h1v5h1v3h-2v2h-2v2h-5v3h-4v-5h2v-5h2z"/>
       <path fill="#eee2d1" d="M9 21H8v5H7v7h1v-3h1zM31 20h1v4h1v7h-2zM10 32h3v2h3v2h7v-1h3v3h-4v2h-9v-3h-2v-2h-1z"/>
       <path fill="#fffdf6" d="M14 13h11v2h3v3h1v6h1v4h-2v3h-2v2h-3v2h-7v-1h-2v-2h-2v-3h-2v-5h1v-5h1v-4h2z"/>
@@ -92,12 +86,22 @@
       <path fill="#06998f" d="M11 12h2v2h-2zM27 15h2v2h-2zM21 3h2v2h-2z"/>
       <path fill="#e53042" d="M18 13h3v2h-3z"/>
       <!-- Scepter -->
-      <path fill="#844024" d="M22 40v-2h2v-3h2v-2h2v-3h2v-2h2v-2h3v3h-2v2h-2v3h-2v2h-2v3h-2v1z"/>
+      <path fill="#844024" d="M22 40v-2h2v-3h2v-2h2v-3h2v-2h2v-2h3v3h-2v2h-2v3h-2v2h-2v3h-2v3h-2v3h-3v-3h2z"/>
       <path fill="#ffca44" d="M23 39v-1h2v-3h2v-2h2v-3h2v-3h-1v-5h2v-2h5v-1h2v-2h2v3h-2v2h1v5h-2v2h-5v2h-2v3h-2v2h-2v3z"/>
       <path fill="#59351e" d="M32 22h5v1h1v4h-5v-1h-1z"/>
       <path fill="#62f5eb" d="M34 23h2v1h1v1h-1v1h-2v-1h-1v-1h1z"/>
       <path fill="#fff2a7" d="M39 18h1v1h-1zM31 22h1v3h-1zM34 23h1v1h-1zM34 27h3v1h-3z"/>
     </g>
+  </defs>
+  <rect width="854" height="240" fill="url(#linear)"/>
+  <g aria-hidden="true">
+    <g class="far">
+      <g transform="translate(854 14) scale(-1 1)" opacity=".42">
+        <use xlink:href="#mesh"/>
+        <use xlink:href="#mesh" y="36" opacity=".6"/>
+      </g>
+    </g>
+    <use xlink:href="#pup" clip-path="url(#above-water)"/>
     <g class="near">
       <use xlink:href="#mesh" opacity=".7"/>
       <use xlink:href="#mesh" y="63" opacity=".32"/>
