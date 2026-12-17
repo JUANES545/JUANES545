@@ -1,7 +1,7 @@
 <div align="center">
 
 # Juan Mejía
-### Backend Engineer · LLM Systems · Full-Stack Applications
+### Software Engineer · Backend · Frontend · Mobile · LLM Systems
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=github&logoColor=white)](https://juanes545.github.io/studio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0)
@@ -9,43 +9,30 @@
 
 </div>
 
-I design and ship backend systems that are measurable, resilient, and easy for teams to operate.
+I build software products end-to-end: backend services, modern frontends, mobile applications, and LLM-powered workflows.
 
-## Core strengths
+## What I build
 
-- **Backend architecture:** Java/Spring Boot and Python services, SQL design, idempotency, async flows, failure recovery.
-- **LLM systems:** tool orchestration, MCP integrations, controlled automation, human-in-the-loop workflows.
-- **Product engineering:** mobile + web applications connected to real operational workflows.
+- **Backend:** Java/Spring Boot and Python services, SQL design, async processing, idempotency, and observability.
+- **Frontend:** React interfaces for operational and product workflows.
+- **Mobile:** Android and React Native applications connected to real backend systems.
+- **LLM systems:** tool orchestration, MCP integrations, and human-in-the-loop AI workflows.
 
-## Highlighted work
+## Recent projects
 
-### Mercado Libre — internal operations platform
-- Built and operated an exception-management flow with **Java 21 + Spring Boot + PostgreSQL + Kafka + React**.
-- Improved queue endpoint p95 from **1.4s to 420ms**.
-- Reduced duplicate reprocessing from **3.1% to 0.4%** with idempotency + outbox.
-
-### Solventa — insurance workflows
-- End-to-end work across backend, mobile integration, CI/CD validation, and operational scenarios.
-- Controlled run completed **160 successful end-to-end flows**.
-
-### Focus Up
-- Product suite with **React Native (iOS/Android)** + **React/Next.js** + **Node/Nest** + **PostgreSQL/Redis**.
-
-## Selected repositories
-
-- [missionview](https://github.com/JUANES545/missionview) — desktop product engineering.
-- [DeckBridge](https://github.com/JUANES545/DeckBridge) — mobile controller app.
-- [DeckBridgeAgent](https://github.com/JUANES545/DeckBridgeAgent) — desktop integration agent.
-- [ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) — OSS contribution context.
+- [**Amon View (MissionView)**](https://github.com/JUANES545/missionview) — desktop product focused on window management and UX flow.
+- [**Stolas Captions**](https://github.com/JUANES545/stolas-captions) — captioning-focused software project.
+- [**Superior Controller**](https://github.com/JUANES545/Superior-Controller) — mobile controller app for hardware/software interaction.
+- [**DeckBridge**](https://github.com/JUANES545/DeckBridge) + [**DeckBridgeAgent**](https://github.com/JUANES545/DeckBridgeAgent) — mobile + desktop integration stack.
 
 ## Tech stack
 
-`Java` · `Spring Boot` · `Python` · `TypeScript` · `Node.js` · `React` · `React Native` · `PostgreSQL` · `Redis` · `Kafka` · `Docker` · `AWS` · `Datadog`
+`Java` · `Spring Boot` · `Python` · `TypeScript` · `Node.js` · `React` · `React Native` · `Android` · `PostgreSQL` · `Redis` · `Kafka` · `Docker` · `AWS` · `Datadog`
 
 ---
 
 <div align="center">
 
-Building backend and AI systems that teams can trust in production.
+Building reliable software systems across backend, frontend, mobile, and AI.
 
 </div>
