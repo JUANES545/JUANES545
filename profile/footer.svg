@@ -1,9 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="854" height="132" viewBox="0 0 854 132" role="img" aria-labelledby="title">
-  <title id="title">A black cat watches the digital tide</title>
+  <title id="title">A black pixel cat types beside the digital tide</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .tide { animation: tide 8s ease-in-out infinite alternate }
+      .paw { animation: type 3.6s steps(2) infinite }
+      .right { animation-delay: .27s }
+    }
+    @keyframes type {
+      0%, 12%, 16%, 28%, 32%, 44%, 65%, 77%, 100% { transform: translateY(0) }
+      5%, 7%, 21%, 23%, 37%, 39%, 70%, 72% { transform: translateY(2px) }
     }
     @keyframes tide {
       from { transform: translate(-20px, 3px) }
@@ -31,6 +37,13 @@
     <path fill="#05080e" stroke="#47c6c2" stroke-width=".5" paint-order="stroke"
           d="M4 0h1v1h1v1h1v1h5V2h1V1h1V0h1v10h-2v2h1v2h1v5h2v-1h1v-5h1v-1h3v2h-2v5h-1v1h-1v1H3v-2h1v-5h1v-2h1v-2H4Z"/>
     <path fill="#ff8075" d="M6 6h2v1H6zM11 6h2v1h-2z"/>
-    <path fill="#25616c" d="M7 19h1v2H7zM11 19h1v2h-1z"/>
+    <path fill="#235763" d="M0 19h19v2h1v4H-1v-4h1z"/>
+    <path fill="#102932" d="M0 20h19v4H0z"/>
+    <path fill="none" stroke="#81ded7" stroke-dasharray="1 1" d="M1 20.5h17M1 22.5h17"/>
+    <path fill="#ff8075" d="M1 20h1v1H1zM7 22h5v1H7zM17 22h1v1h-1z"/>
+    <g fill="#05080e" stroke="#47c6c2" stroke-width=".5" paint-order="stroke">
+      <path class="paw" d="M5 15v2H4v2h1v1h3v-1h1v-2H8v-2"/>
+      <path class="paw right" d="M11 15v2h-1v2h1v1h3v-1h1v-2h-1v-2"/>
+    </g>
   </g>
 </svg>

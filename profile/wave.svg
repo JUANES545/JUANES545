@@ -1,3 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 24" fill="none" stroke="#259da2">
-  <path transform="scale(1 .18)" stroke-width="6" opacity=".6" d="M-40 96 Q50 -2 212 65 T570 69 Q729 -20 894 72"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 854 24" fill="none">
+  <style>
+    .spark { stroke: #ff796f; stroke-linecap: round; stroke-dasharray: 1 1000 }
+    .left { stroke-dashoffset: -190 }
+    .right { stroke-dashoffset: -810 }
+    @media (prefers-reduced-motion: no-preference) {
+      .tide { animation: drift 7s ease-in-out infinite alternate }
+      .left { animation: travel 6s ease-in-out infinite alternate }
+      .right { animation: travel 8s ease-in-out infinite alternate-reverse }
+    }
+    @keyframes drift {
+      from { transform: translate(-30px, 1px) }
+      to { transform: translate(30px, -1px) }
+    }
+    @keyframes travel {
+      from { stroke-dashoffset: var(--start) }
+      to { stroke-dashoffset: var(--end) }
+    }
+  </style>
+  <defs>
+    <path id="wave" pathLength="1000" d="M-40 17 Q50 0 212 12 T570 12 Q729 -3 894 13"/>
+    <g id="pulse">
+      <use xlink:href="#wave" stroke-width="11" opacity=".16"/>
+      <use xlink:href="#wave" stroke-width="7" opacity=".4"/>
+      <use xlink:href="#wave" stroke-width="4"/>
+    </g>
+  </defs>
+  <g class="tide">
+    <use xlink:href="#wave" stroke="#259da2" stroke-width="1.4"/>
+    <use xlink:href="#pulse" class="spark left" style="--start:-100;--end:-465"/>
+    <use xlink:href="#pulse" class="spark right" style="--start:-535;--end:-900"/>
+  </g>
 </svg>
