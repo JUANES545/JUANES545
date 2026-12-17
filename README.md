@@ -1,20 +1,20 @@
-<h1 align="center">Juan Mejía</h1>
+<h1 align="center"><img src="profile/header.svg" width="100%" alt="Juan Mejía"></h1>
 
 <p align="center">
-  Software engineer in Bogotá, Colombia<br>
-  <a href="mailto:juanes.reich@gmail.com">juanes.reich@gmail.com</a> · <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0">LinkedIn</a>
+  <strong>Software engineer</strong> in Bogotá, Colombia
 </p>
 
 <p align="center">
   <a href="https://juanes545.github.io/studio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=2800&amp;pause=1400&amp;color=FF897D&amp;background=171B22&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=72&amp;lines=Live+captions.+No+cloud.;My+phone+is+an+Xbox+gamepad.;One+shortcut.+Every+window." alt="Explore my apps: offline captions, a phone gamepad and a window switcher">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=2800&amp;pause=1400&amp;color=FF897D&amp;background=171B22&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=56&amp;lines=Live+captions.+No+cloud.;My+phone+is+an+Xbox+gamepad.;One+shortcut.+Every+window." alt="Explore my apps: offline captions, a phone gamepad and a window switcher">
   </a>
 </p>
 
 I build mobile and desktop apps, web frontends and backend services. My Android gamepad even lets an LLM press buttons through MCP.
 
 <p align="center">
-  <a href="https://juanes545.github.io/studio/"><img width="190" src="https://img.shields.io/badge/Open%20Studio%20%E2%86%97-B63735?style=for-the-badge" alt="Open Studio, my portfolio"></a>
+  <a href="https://juanes545.github.io/studio/"><img width="190" src="https://img.shields.io/badge/Open%20Studio%20%E2%86%97-B63735?style=for-the-badge" alt="Open Studio, my portfolio"></a><br>
+  <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0">LinkedIn</a> · <a href="mailto:juanes.reich@gmail.com">juanes.reich@gmail.com</a>
 </p>
 
 ## From my desk to yours
@@ -34,7 +34,15 @@ Run desktop shortcuts from a custom button deck on Android.
 <img width="40" align="middle" valign="middle" alt="" src="https://raw.githubusercontent.com/JUANES545/DeckBridgeAgent/master/builds/mac/DeckBridgeMacAgent.iconset/icon_128x128.png"> [**DeckBridge Agent**](https://github.com/JUANES545/DeckBridgeAgent) [![Agent release](https://img.shields.io/github/v/release/JUANES545/DeckBridgeAgent?label=&color=155E69&style=flat-square)](https://github.com/JUANES545/DeckBridgeAgent/releases/latest)<br>
 Connect your deck to a Mac or Windows PC.
 
-**My stack** · Java / Spring Boot · Python · PostgreSQL · TypeScript / React · Kotlin · Rust · C#
+## Inside my toolbox
+
+<img width="205" align="middle" src="https://skillicons.dev/icons?i=java,spring,py,postgres,docker&amp;theme=dark" alt="Java, Spring Boot, Python, PostgreSQL and Docker"> **Backend & data**
+
+<img width="78" align="middle" src="https://skillicons.dev/icons?i=ts,react&amp;theme=dark" alt="TypeScript and React"> **Web**
+
+<img width="78" align="middle" src="https://skillicons.dev/icons?i=kotlin,androidstudio&amp;theme=dark" alt="Kotlin and Android Studio"> **Mobile**
+
+<img width="78" align="middle" src="https://skillicons.dev/icons?i=rust,cs&amp;theme=dark" alt="Rust and C#"> **Desktop**
 
 ## What the snake ate
 
