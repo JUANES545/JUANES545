@@ -32,6 +32,15 @@ jobs:
           grep -q '</svg>' profile/stats.svg
           grep -q '</svg>' profile/snake.svg
           grep -q '</svg>' profile/snake-dark.svg
+      - name: Refresh optional activity graph
+        continue-on-error: true
+        run: |
+          curl -fsSL --max-time 20 --retry 2 'https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JUANES545&days=30&bg_color=171B22&color=ACD8DE&line=64D9DA&point=FF897D&area=true&area_color=155E69&hide_border=true&custom_title=Last%2030%20days' -o activity.tmp
+          grep -q 'Last 30 days' activity.tmp
+          if grep -Eiq '<script|[[:space:]]on[a-z]+=' activity.tmp; then exit 1; fi
+          test "$(grep -oE 'class="ct-point" ct:value="[0-9]+"' activity.tmp | wc -l)" -eq 30
+          grep -q '</svg>' activity.tmp
+          mv activity.tmp profile/activity.svg
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: profile
@@ -53,5 +62,5 @@ jobs:
         with:
           branch: ${{ github.ref_name }}
           skip_checkout: true
-          file_pattern: profile/stats.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg
+          file_pattern: profile/stats.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg profile/activity.svg
           commit_message: Refresh profile activity

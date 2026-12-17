@@ -20,19 +20,19 @@ I build backend services, web interfaces, mobile apps and desktop tools. My favo
 ## Currently shipping
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/7ee29ff4-21c6-4d9a-bad0-918efca841d9"><img width="42%" src="https://raw.githubusercontent.com/JUANES545/stolas-captions/main/docs/media/stolas-captions-poster.jpg" alt="Watch Stolas Captions in action"></a>
+  <a href="https://github.com/JUANES545/stolas-captions#readme"><img width="42%" src="https://raw.githubusercontent.com/JUANES545/stolas-captions/main/docs/media/stolas-captions-poster.jpg" alt="Watch Stolas Captions in action"></a>
   <a href="https://github.com/JUANES545/Superior-Controller#readme"><img width="52%" src="https://raw.githubusercontent.com/JUANES545/Superior-Controller/master/docs/images/superior-controller.png" alt="Explore the Superior Controller gamepad"></a>
 </p>
 
-<img width="40" align="middle" alt="" src="https://raw.githubusercontent.com/JUANES545/stolas-captions/main/assets/stolas/stolas-margin.png"> [**Stolas Captions**](https://github.com/JUANES545/stolas-captions) · [Demo](https://github.com/user-attachments/assets/7ee29ff4-21c6-4d9a-bad0-918efca841d9)<br>
+<img width="40" align="middle" alt="" src="https://raw.githubusercontent.com/JUANES545/stolas-captions/main/assets/stolas/stolas-margin.png"> [**Stolas Captions**](https://github.com/JUANES545/stolas-captions) · [Demo](https://github.com/JUANES545/stolas-captions#readme)<br>
 Caption and translate English and Spanish audio offline on Windows.<br>
 [Download ![Stolas version](https://img.shields.io/github/v/release/JUANES545/stolas-captions?label=&color=155E69&style=flat-square) ![Stolas release date](https://img.shields.io/github/release-date/JUANES545/stolas-captions?label=&color=374452&style=flat-square)](https://github.com/JUANES545/stolas-captions/releases/latest)
 
-<img width="40" align="middle" alt="" src="https://raw.githubusercontent.com/JUANES545/Superior-Controller/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"> [**Superior Controller**](https://github.com/JUANES545/Superior-Controller) · [Setup](https://github.com/JUANES545/Superior-Controller/blob/master/docs/README.md#pairing)<br>
+<img width="40" align="middle" alt="" src="https://raw.githubusercontent.com/JUANES545/Superior-Controller/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"> [**Superior Controller**](https://github.com/JUANES545/Superior-Controller) · [Demo](https://github.com/JUANES545/Superior-Controller#readme) · [Setup](https://github.com/JUANES545/Superior-Controller/blob/master/docs/README.md#pairing)<br>
 Turn Android into a Bluetooth gamepad with an Xbox or PlayStation layout.<br>
 [Download ![Controller version](https://img.shields.io/github/v/release/JUANES545/Superior-Controller?label=&color=155E69&style=flat-square) ![Controller release date](https://img.shields.io/github/release-date/JUANES545/Superior-Controller?label=&color=374452&style=flat-square)](https://github.com/JUANES545/Superior-Controller/releases/latest)
 
-<img width="40" align="middle" alt="" src="https://raw.githubusercontent.com/JUANES545/missionview/main/assets/branding/amon-view.png"> [**Amon View**](https://github.com/JUANES545/missionview) · [Demo](https://github.com/user-attachments/assets/f5e6dfb9-f18e-4013-a5e5-19147b8f3fc2)<br>
+<img width="40" align="middle" alt="" src="https://raw.githubusercontent.com/JUANES545/missionview/main/assets/branding/amon-view.png"> [**Amon View**](https://github.com/JUANES545/missionview) · [Demo](https://github.com/JUANES545/missionview#readme)<br>
 Find a window across displays with one shortcut. My fork of [WindowScatter](https://github.com/RuoChen5251/WindowScatter).<br>
 [Download ![Amon View version](https://img.shields.io/github/v/release/JUANES545/missionview?label=&color=155E69&style=flat-square) ![Amon View release date](https://img.shields.io/github/release-date/JUANES545/missionview?label=&color=374452&style=flat-square)](https://github.com/JUANES545/missionview/releases/latest)
 
@@ -43,6 +43,8 @@ Build a deck of desktop shortcuts on your Android phone.<br>
 <img width="40" align="middle" alt="" src="https://raw.githubusercontent.com/JUANES545/DeckBridgeAgent/master/builds/mac/DeckBridgeMacAgent.iconset/icon_128x128.png"> [**DeckBridge Agent**](https://github.com/JUANES545/DeckBridgeAgent)<br>
 Run those shortcuts on Windows or macOS over your local network.<br>
 [Download ![Agent version](https://img.shields.io/github/v/release/JUANES545/DeckBridgeAgent?label=&color=155E69&style=flat-square) ![Agent release date](https://img.shields.io/github/release-date/JUANES545/DeckBridgeAgent?label=&color=374452&style=flat-square)](https://github.com/JUANES545/DeckBridgeAgent/releases/latest)
+
+<img src="profile/wave.svg" width="100%" alt="">
 
 ## Beyond the UI
 
@@ -63,9 +65,14 @@ When I ask an agent to press a button, my phone sends the same Bluetooth input a
 ## What the snake ate
 
 <p align="center">
-  <img src="profile/stats.svg" alt="GitHub stars, commits, pull requests and repositories contributed to">
-  <img src="profile/languages.svg" alt="Language distribution by code size in my public repositories">
+  <img src="profile/stats.svg" width="300" align="middle" alt="GitHub stars, commits, pull requests and repositories contributed to">
+  <img src="profile/languages.svg" width="300" align="middle" alt="Language distribution by code size in my public repositories">
 </p>
+
+<details>
+  <summary>Daily contributions · Last 30 days</summary>
+  <img src="profile/activity.svg" width="100%" alt="Daily GitHub contributions over the last 30 days">
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
