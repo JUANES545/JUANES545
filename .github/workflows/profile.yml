@@ -23,7 +23,10 @@ jobs:
             profile/snake-dark.svg?palette=github-dark&color_snake=#FF897D&color_dots=#222A34,#19434D,#216D78,#34A7B1,#64D9DA
       - name: Fetch GitHub Stats Extended and reject error cards
         run: |
-          curl -fsSL --retry 3 'https://github-stats-extended.vercel.app/api?username=JUANES545&hide=issues,stars,contribs&hide_rank=true&show_icons=true&hide_title=true&hide_border=true&bg_color=171B22&text_color=F0F4F8&icon_color=64D9DA' -o profile/stats.svg
+          curl -fsSL --retry 3 'https://github-stats-extended.vercel.app/api?username=JUANES545&hide=issues&hide_rank=true&show_icons=true&hide_title=true&hide_border=true&bg_color=171B22&text_color=F0F4F8&icon_color=64D9DA&card_width=340' -o profile/stats.svg
+          curl -fsSL --retry 3 'https://github-stats-extended.vercel.app/api/top-langs?username=JUANES545&layout=compact&langs_count=6&hide_border=true&bg_color=171B22&text_color=F0F4F8&title_color=64D9DA&card_width=340' -o profile/languages.svg
+          grep -q 'data-testid="lang-name"' profile/languages.svg
+          grep -q '</svg>' profile/languages.svg
           grep -q 'data-testid="commits"' profile/stats.svg
           grep -q 'data-testid="prs"' profile/stats.svg
           grep -q '</svg>' profile/stats.svg
@@ -50,5 +53,5 @@ jobs:
         with:
           branch: ${{ github.ref_name }}
           skip_checkout: true
-          file_pattern: profile/stats.svg profile/snake.svg profile/snake-dark.svg
+          file_pattern: profile/stats.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg
           commit_message: Refresh profile activity

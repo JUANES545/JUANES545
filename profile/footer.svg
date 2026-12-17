@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="854" height="132" viewBox="0 0 854 132" role="img" aria-labelledby="title">
+  <title id="title">A black cat watches the digital tide</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tide { animation: tide 8s ease-in-out infinite alternate }
+    }
+    @keyframes tide {
+      from { transform: translate(-20px, 3px) }
+      to { transform: translate(20px, -3px) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#147681"/>
+      <stop offset=".6" stop-color="#092f39"/>
+      <stop offset="1" stop-color="#171b22"/>
+    </linearGradient>
+    <path id="wave" d="M-40 96 Q50 -2 212 65 T570 69 Q729 -20 894 72"/>
+  </defs>
+  <path fill="url(#sea)" d="M-40 96 Q50 -2 212 65 T570 69 Q729 -20 894 72 V140 H-40Z"/>
+  <g class="tide" fill="none" stroke="#58e2d8">
+    <use xlink:href="#wave" stroke-width="2" stroke-dasharray="1 13" stroke-linecap="round"/>
+    <use xlink:href="#wave" y="5"/>
+    <use xlink:href="#wave" y="11" opacity=".7"/>
+    <use xlink:href="#wave" y="20" opacity=".45"/>
+    <use xlink:href="#wave" y="32" opacity=".25"/>
+  </g>
+  <path fill="#07151f" stroke="#25616c" d="M322 134v-6h16v-8h16v-8h12v-8h16V92h94v8h16v12h18v8h16v14"/>
+  <g transform="translate(382 9) scale(4)" shape-rendering="crispEdges">
+    <path fill="#05080e" stroke="#47c6c2" stroke-width=".5" paint-order="stroke"
+          d="M4 0h1v1h1v1h1v1h5V2h1V1h1V0h1v10h-2v2h1v2h1v5h2v-1h1v-5h1v-1h3v2h-2v5h-1v1h-1v1H3v-2h1v-5h1v-2h1v-2H4Z"/>
+    <path fill="#ff8075" d="M6 6h2v1H6zM11 6h2v1h-2z"/>
+    <path fill="#25616c" d="M7 19h1v2H7zM11 19h1v2h-1z"/>
+  </g>
+</svg>
