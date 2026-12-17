@@ -1,26 +1,83 @@
-
-      <svg
-        width="854"
-        height="240"
-        viewBox="0 0 854 240"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <style>
-      .text {   font-size: 84px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 20px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } 
-      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
-    </style>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 854 240"
-        >
-          <defs>
-              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#171B22"/><stop offset="55%" stop-color="#104653"/><stop offset="100%" stop-color="#12888D"/>
-              </linearGradient>
-            </defs>
-          <path fill="url(#linear)"  fill-opacity="1" d="m 0 0 T 0 190 Q 110 65 220 175 T 440 180 T 660 170 T 880 195 T 880 0 z"></path>
-        </svg>
-         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="30%" class="text" style="fill:#FFFFFF;" stroke="#none" stroke-width="1" >Juan Mejía</text>
-        
-      </svg>
-    
+<svg width="854" height="240" viewBox="0 0 854 240"
+     xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     role="img" aria-labelledby="title description">
+  <title id="title">Juan Mejía</title>
+  <desc id="description">Turquoise waves of code roll across a dark sea. Two coral lights follow the crests below Juan's name.</desc>
+  <style>
+    text { font-family: Consolas, "Liberation Mono", Menlo, monospace }
+    .code { font-size: 13px; letter-spacing: 7px; fill: #8ff6eb }
+    .spark { fill: none; stroke: #ff796f; stroke-linecap: round; stroke-dasharray: 3 1000 }
+    .left { stroke-dashoffset: -148 }
+    .right { stroke-dashoffset: -832 }
+    @media (prefers-reduced-motion: no-preference) {
+      .far { animation: drift 10s ease-in-out infinite alternate }
+      .near { animation: swell 7s ease-in-out infinite alternate }
+      .left { animation: rise 6s ease-in-out infinite alternate }
+      .right { animation: fall 8s ease-in-out infinite alternate }
+    }
+    @keyframes drift {
+      from { transform: translate(-26px, 5px) }
+      to { transform: translate(32px, -7px) }
+    }
+    @keyframes swell {
+      from { transform: translate(25px, -4px) }
+      to { transform: translate(-28px, 5px) }
+    }
+    @keyframes rise {
+      from { stroke-dashoffset: -85 }
+      to { stroke-dashoffset: -305 }
+    }
+    @keyframes fall {
+      from { stroke-dashoffset: -895 }
+      to { stroke-dashoffset: -685 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="linear" x2="0" y2="1">
+      <stop stop-color="#171b22"/>
+      <stop offset=".7" stop-color="#092f39"/>
+      <stop offset="1" stop-color="#071c27"/>
+    </linearGradient>
+    <linearGradient id="foam">
+      <stop stop-color="#37e4d2"/>
+      <stop offset=".45" stop-color="#20788d"/>
+      <stop offset=".85" stop-color="#66fff0"/>
+      <stop offset="1" stop-color="#23a7b6"/>
+    </linearGradient>
+    <path id="crest" pathLength="1000" d="M-60 172 C65 36 114 145 241 175 S500 235 656 156 S802 81 914 170"/>
+    <g id="mesh" fill="none" stroke="url(#foam)">
+      <use xlink:href="#crest"/>
+      <path d="M-60 175 C68 51 113 141 241 177 S500 230 656 162 S804 82 914 174"/>
+      <path d="M-60 179 C71 66 112 137 241 179 S500 225 656 168 S806 83 914 178"/>
+      <path d="M-60 184 C74 81 111 133 241 181 S500 220 656 174 S808 84 914 182"/>
+      <path d="M-60 190 C77 96 110 129 241 183 S500 215 656 180 S810 85 914 186"/>
+      <path d="M-60 197 C80 111 109 125 241 185 S500 210 656 186 S812 86 914 190"/>
+      <path d="M-60 205 C83 126 108 121 241 187 S500 205 656 192 S814 87 914 194"/>
+      <path d="M-60 214 C86 141 107 117 241 189 S500 200 656 198 S816 88 914 198"/>
+    </g>
+    <g id="light">
+      <use xlink:href="#crest" stroke-width="13" opacity=".12"/>
+      <use xlink:href="#crest" stroke-width="7" opacity=".35"/>
+      <use xlink:href="#crest" stroke-width="3.5"/>
+    </g>
+  </defs>
+  <rect width="854" height="240" fill="url(#linear)"/>
+  <g aria-hidden="true">
+    <g class="far">
+      <g transform="translate(854 14) scale(-1 1)" opacity=".42">
+        <use xlink:href="#mesh"/>
+        <use xlink:href="#mesh" y="36" opacity=".6"/>
+      </g>
+    </g>
+    <g class="near">
+      <use xlink:href="#mesh" opacity=".7"/>
+      <use xlink:href="#mesh" y="63" opacity=".32"/>
+      <use xlink:href="#crest" fill="none" stroke="#a3fff5" stroke-width="2.5" stroke-linecap="round" stroke-dasharray=".1 14"/>
+      <text class="code" dy="-9"><textPath xlink:href="#crest" startOffset="10%">0 1 { / } 0</textPath></text>
+      <text class="code" dy="-9"><textPath xlink:href="#crest" startOffset="74%">{ 1 / 0 } 1</textPath></text>
+      <use xlink:href="#light" class="spark left"/>
+      <use xlink:href="#light" class="spark right"/>
+    </g>
+  </g>
+  <text x="427" y="106" text-anchor="middle" font-size="80" font-weight="700" fill="#f4fffe">Juan Mejía</text>
+</svg>
