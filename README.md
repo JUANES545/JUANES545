@@ -77,7 +77,7 @@ Run those shortcuts on Windows or macOS over your local network.
 </picture>
 
 <p align="center">
-  <a href="https://juanes545.github.io/WebJuan/"><strong>Secret level</strong> · Play my 3D Unity game<br>
+  <a href="https://juanes545.github.io/studio/game/"><strong>Secret level</strong> · Play Cordillera Drive, a game I built with Three.js<br>
     <img src="profile/footer.svg" width="100%" alt="A black pixel cat with coral eyes guards the secret level">
   </a>
 </p>
