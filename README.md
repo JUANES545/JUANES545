@@ -13,6 +13,8 @@
 I build backend services, web interfaces, mobile apps and desktop tools. My favorite projects connect devices: I turned my Android phone into a PC gamepad that even an LLM can use.
 
 <p align="center">
+  Drive through Bogotá to explore my apps in a playable Three.js portfolio.<br>
+  <a href="https://juanes545.github.io/studio/game/"><img width="279" src="https://img.shields.io/badge/Play%20Cordillera%20Drive-155E69?style=for-the-badge" alt="Play Cordillera Drive"></a>
   <a href="https://juanes545.github.io/studio/"><img width="190" src="https://img.shields.io/badge/Open%20Studio%20%E2%86%97-B63735?style=for-the-badge" alt="Open Studio, my portfolio"></a><br>
   <a href="https://www.linkedin.com/in/juan-mej%C3%ADa-b90b821a0">LinkedIn</a> · <a href="mailto:juanes.reich@gmail.com">juanes.reich@gmail.com</a>
 </p>
